@@ -20,7 +20,7 @@ from . import test_shufflecorrcrosscov
 modules = [create_testarrays, defs, test_checkarg, test_coreutils, test_epoched,
            test_geometry, test_ifdv, test_iodarr, test_multichannel,
            test_samplesource, test_signatures, test_stats, test_testsignals,
-           test_uniformtime, test_uniformtime_processing]
+           test_uniformtime, test_uniformtime_processing, test_shufflecorrcrosscov]
 
 def test(verbosity=1):
     suite = TestSuite()
