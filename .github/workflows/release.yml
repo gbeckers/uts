@@ -82,7 +82,9 @@ jobs:
       # One platform failing should not hide whether the others are healthy.
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, windows-latest, macos-14]
+        # macos-14 was retired by GitHub on 2 November 2026; macos-15 is the
+        # oldest macOS image still offered (Apple Silicon, like macos-14 was).
+        os: [ubuntu-latest, windows-latest, macos-15]
 
     steps:
       - uses: actions/checkout@v7
